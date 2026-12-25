@@ -1,0 +1,323 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  scroll-behavior: smooth;
+  font-family: 'Inter', 'Poppins', sans-serif;
+}
+
+/* ----------------- Back Button (Subpages) ----------------- */
+.back-btn {
+  position: fixed;
+  top: 24px;
+  left: 24px;
+  z-index: 10;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transition: 0.3s ease;
+}
+
+.back-btn:hover {
+  background: #fff;
+  color: #262626;
+}
+
+/* ----------------- Page 1: Intro ----------------- */
+#intro {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+#intro::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 1;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  padding: 40px;
+  flex-wrap: wrap;
+  color: #fff;
+  max-width: 1200px;
+}
+
+.profile-pic img {
+  max-width: 320px;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.text-section {
+  max-width: 600px;
+  text-align: left;
+  flex: 1;
+}
+
+.text-section h1 {
+  font-size: 60px;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.text-section p {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.text-section .bio {
+  font-size: 16px;
+  text-align: justify;
+  margin-bottom: 30px;
+  color: #fff;
+  line-height: 1.6;
+}
+
+.menu-section ul {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.menu-section ul li {
+  list-style: none;
+  width: 60px;
+  height: 60px;
+  background: white;
+  border-radius: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.5s;
+  position: relative;
+  cursor: pointer;
+}
+
+.menu-section ul li::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 60px;
+  background: linear-gradient(45deg, var(--i), var(--j));
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.menu-section ul li:hover {
+  width: 180px;
+}
+
+.menu-section ul li:hover::before {
+  opacity: 1;
+}
+
+.menu-section ul li ion-icon {
+  color: #777;
+  font-size: 1.75em;
+  transition: 0.5s;
+}
+
+.menu-section ul li:hover ion-icon {
+  transform: scale(0);
+  color: #fff;
+}
+
+.menu-section ul li .title {
+  position: absolute;
+  color: #fff;
+  font-size: 1.1em;
+  text-transform: uppercase;
+  transform: scale(0);
+  transition: 0.5s;
+}
+
+.menu-section ul li:hover .title {
+  transform: scale(1);
+  transition-delay: 0.25s;
+}
+
+.menu-section ul li a {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+
+/* ----------------- Page 2: Tools ----------------- */
+#tools {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+  padding: 100px 20px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+#tools h2 {
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+}
+
+.gallery {
+  background: transparent;
+  width: 85%;
+  max-width: 1000px;
+}
+
+.gallery-cell {
+  width: 200px;
+  height: 200px;
+  margin-right: 16px;
+  background: #fff;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.gallery-cell img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* ----------------- Page 3: Contact ----------------- */
+#contact {
+  width: 100%;
+  min-height: 100vh;
+  background: #262626;
+  padding: 80px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+#contact h2 {
+  color: #fff;
+  font-size: 2.2rem;
+}
+
+#contact ul {
+  display: flex;
+  gap: 30px;
+}
+
+#contact ul li {
+  list-style: none;
+}
+
+#contact ul li a {
+  width: 90px;
+  height: 90px;
+  background-color: #fff;
+  text-align: center;
+  line-height: 90px;
+  font-size: 38px;
+  display: block;
+  border-radius: 50%;
+  position: relative;
+  overflow: hidden;
+  border: 3px solid #fff;
+  z-index: 1;
+  transition: 0.3s ease;
+}
+
+#contact ul li a .icon {
+  position: relative;
+  color: #262626;
+  transition: 0.5s;
+  z-index: 3;
+}
+
+#contact ul li a:hover .icon {
+  color: #fff;
+  transform: rotateY(360deg);
+}
+
+#contact ul li a:before {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transition: 0.5s;
+  z-index: 2;
+}
+
+#contact ul li a:hover:before {
+  top: 0;
+}
+
+#contact ul li:nth-child(1) a:before { background: #0077b5; }
+#contact ul li:nth-child(2) a:before { background: #ea4335; }
+
+/* ----------------- Responsive ----------------- */
+@media (max-width: 900px) {
+  .content {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+    padding: 20px;
+  }
+  .profile-pic img {
+    max-width: 220px;
+  }
+  .text-section h1 {
+    font-size: 40px;
+  }
+  .text-section p {
+    font-size: 18px;
+  }
+  .menu-section ul {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 500px) {
+  #intro {
+    padding: 20px;
+  }
+  .content {
+    gap: 20px;
+  }
+  .text-section .bio {
+    font-size: 14px;
+  }
+}
