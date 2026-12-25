@@ -2,33 +2,47 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dilipkumaar | Portfolio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
   <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css" integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+  <!-- Section 1: Intro -->
   <section id="intro">
-    <div class="content">
+    <div class="content fade-element">
       <div class="profile-pic">
         <img src="images/IMG_9397.JPG" alt="Profile Photo">
       </div>
       <div class="text-section">
         <h1>DILIPKUMAAR</h1>
-        <p>Econometrics | Data Science | Research</p>
+        <p class="subtitle">Econometrics | Data Science | Research</p>
         <p class="bio">
           I am an Economist and Research Analyst, and an Economics post graduate from the Madras School of Economics specializing in Environmental Economics. With expertise in Regression, Visualization, and Research, I focus on using data driven approaches to solve real world policy challenges and deliver actionable insights.
         </p>
+
+        <div class="tech-stack">
+          <span>Python</span>
+          <span>R</span>
+          <span>SQL</span>
+          <span>Stata</span>
+          <span>SPSS</span>
+          <span>Tableau</span>
+          <span>Power BI</span>
+          <span>Excel</span>
+          <span>GitHub</span>
+        </div>
+
         <div class="menu-section">
           <ul>
-            <li style="--i:#80FF72;--j:#7EE8FA">
-              <a href="tools.html"></a>
-              <span class="icon"><ion-icon name="construct-outline"></ion-icon></span>
-              <span class="title">Tools</span>
+            <li style="--i:#a955ff;--j:#ea51ff">
+              <a href="#journey-timeline"></a>
+              <span class="icon"><ion-icon name="briefcase-outline"></ion-icon></span>
+              <span class="title">Journey</span>
             </li>
             <li style="--i:#56CCF2;--j:#2F80ED">
               <a href="https://drive.google.com/file/d/1_ntPA5L7nuSCztztytAl8JZwRyKr0OIt/view?usp=sharing" target="_blank"></a>
@@ -36,7 +50,7 @@
               <span class="title">Resume</span>
             </li>
             <li style="--i:#FF9966;--j:#FF5E62">
-              <a href="contact.html"></a>
+              <a href="#contact"></a>
               <span class="icon"><ion-icon name="person-outline"></ion-icon></span>
               <span class="title">Contact</span>
             </li>
@@ -46,21 +60,83 @@
     </div>
   </section>
 
+  <!-- Section 2: Career & Education Timeline -->
+  <section id="journey-timeline">
+    <main>
+      <h1 class="heading fade-element">Journey</h1>
+
+      <!-- 1. UG College & Degree -->
+      <section class="timeline-item fade-element">
+        <span class="timeline-date">20XX to 20XX</span>
+        <h2>Undergraduate Degree</h2>
+        <p class="timeline-org">College Name Placeholder</p>
+        <ul>
+          <li>Degree name and specialization placeholder.</li>
+          <li>Key academic highlight, coursework, or research focus placeholder.</li>
+        </ul>
+      </section>
+
+      <!-- 2. Internship -->
+      <section class="timeline-item fade-element">
+        <span class="timeline-date">Month 20XX to Month 20XX</span>
+        <h2>Intern Role Title</h2>
+        <p class="timeline-org">Organization Name Placeholder</p>
+        <ul>
+          <li>Brief description of your internship project or responsibilities placeholder.</li>
+          <li>Key tools used or measurable outcome placeholder.</li>
+        </ul>
+      </section>
+
+      <!-- 3. PG College & Degree -->
+      <section class="timeline-item fade-element">
+        <span class="timeline-date">20XX to 20XX</span>
+        <h2>Post Graduate Degree in Economics</h2>
+        <p class="timeline-org">Madras School of Economics</p>
+        <ul>
+          <li>Specialized in Environmental Economics, Econometrics, and Research.</li>
+          <li>Thesis or key graduate research highlight placeholder.</li>
+        </ul>
+      </section>
+
+      <!-- 4. Current Role -->
+      <section class="timeline-item fade-element">
+        <span class="timeline-date">Month 20XX to Present</span>
+        <h2>Economist & Research Analyst</h2>
+        <p class="timeline-org">Company Name Placeholder</p>
+        <ul>
+          <li>Key responsibility or policy/economic research area placeholder.</li>
+          <li>Data tooling, modeling, or visualization work placeholder.</li>
+        </ul>
+      </section>
+    </main>
+  </section>
+
+  <!-- Section 3: Contact (End of the timeline) -->
+  <section id="contact">
+    <div class="contact-inner fade-element">
+      <h2>Let's Connect</h2>
+      <ul>
+        <li>
+          <a href="https://www.linkedin.com/in/dilipkumaar-narayanan" target="_blank" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in icon"></i>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:dilipkumaar@yahoo.com" aria-label="Email">
+            <i class="fas fa-envelope icon"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/dilipkumaar12123" target="_blank" aria-label="GitHub">
+            <i class="fab fa-github icon"></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
   <script src="https://cdn.jsdelivr.net/npm/three@0.134.0/build/three.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
-  <script>
-    VANTA.NET({
-      el: "#intro",
-      mouseControls: true,
-      touchControls: true,
-      gyroControls: false,
-      minHeight: 200.00,
-      minWidth: 200.00,
-      scale: 1.00,
-      scaleMobile: 1.00,
-      color: 0xffffff,
-      backgroundColor: 0x000000
-    });
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>
